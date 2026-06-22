@@ -1,4 +1,3 @@
-# CSC3042F Assignment 2
 submission for the grapheme-to-phoneme sequence modelling assignment. The notebook trains and compares three from-scratch LSTM encoder - decoder models:
 - no context after decoder initialisation
 - fixed encoder context at every decoder step
